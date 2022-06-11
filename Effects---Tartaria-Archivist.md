@@ -1,9 +1,6 @@
 ## Sliceframe
 
 Chop an image into vertical slices
-```javascript
-sliceFrame(n, verticalOffsetPct, sk, graphic, options, royalties) 
-```
 
 ### Examples: 
 
@@ -30,6 +27,11 @@ sliceFrame(WIDTH, .05, sk, referenceGraphic, {}, royalties);
 <img src="https://user-images.githubusercontent.com/43496244/173208044-41ed85f8-0360-42aa-819c-906048b8be93.png" width="256">
 
 ### Parameters:
+
+```javascript
+sliceFrame(n, verticalOffsetPct, sk, graphic, options, royalties) 
+```
+
   n (int) -> The number of slices to make.  
   verticalOffsetPct (decimal) -> The percentage of the height of the screen that the slice will be adjusted by.   
   sk (P5 Sketch) -> The main sketch to copy the slices to  
