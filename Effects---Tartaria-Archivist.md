@@ -32,6 +32,9 @@ sliceFrame(n, verticalOffsetPct, sk, graphic, options, royalties)
 <img src="https://user-images.githubusercontent.com/43496244/173207953-6984c495-1acf-4c22-928b-8bd4265333b2.png" width="256">
 
 #### Making a slice for each pixel of the width and using a 3% vertical offset makes a blur effect
+```javascript
+sliceFrame(WIDTH, .05, sk, referenceGraphic, {}, royalties);
+```
 
 <img src="https://user-images.githubusercontent.com/43496244/173207068-8d688c83-6b1f-4cee-b6bf-a0ca3d24dbd0.jpg" width="256">
 <img src="https://user-images.githubusercontent.com/43496244/173208044-41ed85f8-0360-42aa-819c-906048b8be93.png" width="256">
