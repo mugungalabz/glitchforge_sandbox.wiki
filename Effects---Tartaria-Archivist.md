@@ -4,16 +4,6 @@ Chop an image into vertical slices
 ```javascript
 sliceFrame(n, verticalOffsetPct, sk, graphic, options, royalties) 
 ```
-### Parameters:
-  n (int) -> The number of slices to make.
-  verticalOffsetPct (decimal) -> The percentage of the height of the screen that the slice will be adjusted by. 
-  sk (P5 Sketch) -> The main sketch to copy the slices to
-  g (PGraphic) -> A PGraphic object used as the source of the sketches
-  options (object) -> optional parameters
-    randomSliceWidth (boolean) -> Instead of each slice being the same width, it will be a random width
-    minSliceWidth (int) -> Used with randomSliceWidth
-  royalties (object) -> royalties dictionary from the main sketch
-
 
 ### Examples: 
 
@@ -39,3 +29,12 @@ sliceFrame(WIDTH, .05, sk, referenceGraphic, {}, royalties);
 <img src="https://user-images.githubusercontent.com/43496244/173207068-8d688c83-6b1f-4cee-b6bf-a0ca3d24dbd0.jpg" width="256">
 <img src="https://user-images.githubusercontent.com/43496244/173208044-41ed85f8-0360-42aa-819c-906048b8be93.png" width="256">
 
+### Parameters:
+  n (int) -> The number of slices to make.  
+  verticalOffsetPct (decimal) -> The percentage of the height of the screen that the slice will be adjusted by. 
+  sk (P5 Sketch) -> The main sketch to copy the slices to
+  g (PGraphic) -> A PGraphic object used as the source of the sketches
+  options (object) -> optional parameters
+    randomSliceWidth (boolean) -> Instead of each slice being the same width, it will be a random width
+    minSliceWidth (int) -> Used with randomSliceWidth
+  royalties (object) -> royalties dictionary from the main sketch
