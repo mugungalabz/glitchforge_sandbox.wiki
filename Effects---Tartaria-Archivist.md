@@ -4,7 +4,7 @@ Chop an image into vertical slices
 ```javascript
 sliceFrame(n, verticalOffsetPct, sk, graphic, options, royalties) 
 ```
-Parameters:
+### Parameters:
   n (int) -> The number of slices to make.
   verticalOffsetPct (decimal) -> The percentage of the height of the screen that the slice will be adjusted by. 
   sk (P5 Sketch) -> The main sketch to copy the slices to
@@ -15,9 +15,9 @@ Parameters:
   royalties (object) -> royalties dictionary from the main sketch
 
 
-Examples: 
+### Examples: 
 
-Color the background of the main sketch pink and then slice the image onto it: 
+#### Color the background of the main sketch pink and then slice the image onto it: 
 
 ```javascript
     let image = await sketch.loadImage('./assets/samples/flower_girl.jpg')
@@ -31,4 +31,8 @@ Color the background of the main sketch pink and then slice the image onto it:
 <img src="https://user-images.githubusercontent.com/43496244/173207068-8d688c83-6b1f-4cee-b6bf-a0ca3d24dbd0.jpg" width="256">
 <img src="https://user-images.githubusercontent.com/43496244/173207953-6984c495-1acf-4c22-928b-8bd4265333b2.png" width="256">
 
+#### Making a slice for each pixel of the width and using a 3% vertical offset makes a blur effect
+
+<img src="https://user-images.githubusercontent.com/43496244/173207068-8d688c83-6b1f-4cee-b6bf-a0ca3d24dbd0.jpg" width="256">
+<img src="https://user-images.githubusercontent.com/43496244/173208044-41ed85f8-0360-42aa-819c-906048b8be93.png" width="256">
 
