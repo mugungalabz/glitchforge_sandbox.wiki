@@ -2,10 +2,33 @@
 
 Chop an image into vertical slices
 ```javascript
-sliceFrame(n, verticalOffsetPct, sk, graphic, options, royalties) {
+sliceFrame(n, verticalOffsetPct, sk, graphic, options, royalties) 
+```
+Parameters:
+  n (int) -> The number of slices to make.
+  verticalOffsetPct (decimal) -> The percentage of the height of the screen that the slice will be adjusted by. 
+  sk (P5 Sketch) -> The main sketch to copy the slices to
+  g (PGraphic) -> A PGraphic object used as the source of the sketches
+  options (object) -> optional parameters
+    randomSliceWidth (boolean) -> Instead of each slice being the same width, it will be a random width
+    minSliceWidth (int) -> Used with randomSliceWidth
+  royalties (object) -> royalties dictionary from the main sketch
+
+
+Examples: 
+
+Color the background of the main sketch pink and then slice the image onto it: 
+
+```javascript
+    let image = await sketch.loadImage('./assets/samples/flower_girl.jpg')
+    let referenceGraphic = sketch.createGraphics(WIDTH, HEIGHT);
+    referenceGraphic.copy(image, 0, 0, WIDTH, HEIGHT, 0, 0, WIDTH, HEIGHT);
+    sketch.background(225, 0, 100)
+    sliceFrame(15, .5, sketch, referenceGraphic, { randomSliceWidth: true }, royalties);
 ```
 
 
-
 <img src="https://user-images.githubusercontent.com/43496244/173207068-8d688c83-6b1f-4cee-b6bf-a0ca3d24dbd0.jpg" width="256">
-<img src="https://user-images.githubusercontent.com/43496244/173207419-211a408b-5deb-4022-b751-424bac84f4c9.png" width="256">
+<img src="https://user-images.githubusercontent.com/43496244/173207953-6984c495-1acf-4c22-928b-8bd4265333b2.png" width="256">
+
+
