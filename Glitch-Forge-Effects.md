@@ -14,13 +14,5 @@ TIP: If you're working on a Glitch Forge project, it is a good idea to write you
 
 ## Tips
 
-## Effect Library:
-
-### Tartaria Archivist
-
-#### Sliceframe
-
-
-![](2022-06-11-16-33-30.png)
 
 
