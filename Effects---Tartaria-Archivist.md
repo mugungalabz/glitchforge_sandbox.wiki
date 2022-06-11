@@ -40,11 +40,11 @@ sliceFrame(WIDTH / 50, 2, sketch, referenceGraphic, {}, royalties);
 
 ### Parameters:
 
-####Input
+#### Input
 
 sliceFrame needs an P5.js Sketch and a graphic to copy to it
 
-####Output
+#### Output
 
 The Sketch is edited in place  
 
