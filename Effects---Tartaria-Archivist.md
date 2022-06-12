@@ -57,7 +57,7 @@ sliceFrame(n, verticalOffsetPct, sk, graphic, options, royalties)
   **verticalOffsetPct** (decimal) -> The percentage of the height of the screen that the slice will be adjusted by.   
   **sk** (P5 Sketch) -> The main sketch to copy the slices to  
   **g** (PGraphic) -> A PGraphic object used as the source of the sketches  
-  **options **(object) -> optional parameters  
+  **options** (object) -> optional parameters  
   —-_randomSliceWidth_ (boolean) -> Instead of each slice being the same width, it will be a random width  
   —-_minSliceWidth _(int) -> Used with randomSliceWidth  
   **royalties** (object) -> royalties dictionary from the main sketch
