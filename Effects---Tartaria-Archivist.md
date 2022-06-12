@@ -53,7 +53,7 @@ The Sketch is edited in place
 sliceFrame(n, verticalOffsetPct, sk, graphic, options, royalties) 
 ```
 
- ** n** (int) -> The number of slices to make.  
+  **n** (int) -> The number of slices to make.  
   **verticalOffsetPct** (decimal) -> The percentage of the height of the screen that the slice will be adjusted by.   
   **sk** (P5 Sketch) -> The main sketch to copy the slices to  
   **g** (PGraphic) -> A PGraphic object used as the source of the sketches  
