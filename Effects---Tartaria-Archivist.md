@@ -22,7 +22,7 @@ Chop an image into vertical slices
 
 #### Make slice 1 pixel wide and using a tiny (3%) vertical offset creates a blur effect:
 ```javascript
-sliceFrame(WIDTH, .05, sk, referenceGraphic, {}, royalties);
+sliceFrame(WIDTH, .03, sk, referenceGraphic, {}, royalties);
 ```
 
 <img src="https://user-images.githubusercontent.com/43496244/173207068-8d688c83-6b1f-4cee-b6bf-a0ca3d24dbd0.jpg" width="256">
