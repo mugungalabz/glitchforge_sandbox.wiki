@@ -1,8 +1,9 @@
-Generally Troubleshooting Advice
+_Generally Troubleshooting Advice_
 
 ## Cloning the Sandbox
 ### Module Not Found Error
 Need to run `npm install` from the main directory when initially cloning the project
+
 
 
 ## Installing on Ubuntu:
